@@ -16,3 +16,11 @@ For Low Level Interface to Twitter we'll use the [Twitter4J Project](http://twit
 For JSON we'll use the relatively simple [org.json project](http://www.json.org/java/)
 
 For Activity Streams we'll use the reference implementation in Java [Activity Streams 2.0 Reference Implementation](https://github.com/OpenSocial/activitystreams)
+
+For logging we'll use [Log4j2](https://github.com/logentries/le_java/wiki/Log4j2)
+
+### Coding and Construction Guidelines
+
+1. We'll use a very simple architecture
+2. When we can we'll avoid using complex design patterns or class hierarchies
+4. When we can we'll also avoid dependency injection and other complex Java componentry
