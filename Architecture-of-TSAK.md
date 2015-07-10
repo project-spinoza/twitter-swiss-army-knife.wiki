@@ -24,3 +24,5 @@ For logging we'll use [Log4j2](https://github.com/logentries/le_java/wiki/Log4j2
 1. We'll use a very simple architecture
 2. When we can we'll avoid using complex design patterns or class hierarchies
 4. When we can we'll also avoid dependency injection and other complex Java componentry
+5. If we can we'll construct this as one big loop
+
