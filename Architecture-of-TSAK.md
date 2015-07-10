@@ -1,4 +1,6 @@
 
+### Usage Patterns
+
 ### Third Party Libraries
 
 For Command Line We'll use the [JCommander Project](http://jcommander.org/)
