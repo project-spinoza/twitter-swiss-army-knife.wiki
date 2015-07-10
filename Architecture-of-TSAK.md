@@ -1,6 +1,11 @@
 
 ### Usage Patterns
 
+1. The primary use of this tool is to retrieve information from Twitter's REST API
+2. The tool's usage should be trough a command line facility
+3. Twitter credentials should be specifiable through command line options or through environment variables
+
+
 ### Third Party Libraries
 
 For Command Line We'll use the [JCommander Project](http://jcommander.org/)
