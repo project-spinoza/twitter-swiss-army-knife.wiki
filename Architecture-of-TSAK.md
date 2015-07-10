@@ -26,3 +26,8 @@ For logging we'll use [Log4j2](https://github.com/logentries/le_java/wiki/Log4j2
 4. When we can we'll also avoid dependency injection and other complex Java componentry
 5. If we can we'll construct this as one big loop
 
+### Architecture Layering
+
+1. Main.java will be the top level driver class
+2. CLIHandler.java will contain all the Command Line Logic
+
