@@ -1,0 +1,211 @@
+<h4>TSAK SUPPORT MATRIX MILESTONE</h4>
+<br>
+<h4>TSAK DEVELOPMENT</h4>
+<h4>1. MS_JUL_END_2015</h4>
+{|
+|No. || API || Usage || Status
+|-
+|1.1 || getAccountSettings() || [[view| http://openspinoza.org/tsak/dump-account-setting]] || Done
+|-
+|1.2 || getUserTimeline() || [[view| http://openspinoza.org/tsak/dumpusertimeline]] || Done
+|-
+|1.3 || getHomeTimeline() || [[view| http://openspinoza.org/tsak/dumphometimeline]] || Done
+|-
+|1.4 || getRetweetsOfMe() || [[view| http://openspinoza.org/tsak/get-own-retweets]] || Done
+|-
+|1.5 || search(query) || [[view| http://openspinoza.org/tsak/searchtweets]] || Done
+|-
+|1.6 || getFriendsIDs() || [[view| http://openspinoza.org/tsak/dumpfriends]] || Done
+|-
+|1.7 || getFollowersIDs() || [[view| http://openspinoza.org/tsak/dumpfollowers]] || Done
+|}
+<br>
+<h4>2. MS_AUG_MID_2015</h4>
+{|
+|No. || API || Usage || Status
+|-
+|2.1 || showStatus(statusId) || [[view| http://openspinoza.org/tsak/dump-status-by-id]] || Done
+|-
+|2.2 || getRetweeters(statusId) || [[view| http://openspinoza.org/tsak/dump-retweeters-by-status-id]] || Done
+|-
+|2.3 || getMentionsTimeline() || [[view| http://openspinoza.org/tsak/dump-mention-timeline]] || Done
+|-
+|2.4 || lookupUsers(userId[]) || [[view| http://openspinoza.org/tsak/dump-user-lookup]] || Done
+|-
+|2.5 || getBlocksList() || [[view| http://openspinoza.org/tsak/dump-block-users]] || Done
+|-
+|2.6 || getBlocksIDs() || [[view| http://openspinoza.org/tsak/dump-block-users]] || Done
+|-
+|2.7 || showUser(userId) || [[view| http://openspinoza.org/tsak/dump-user-lookup]] || Done
+|-
+|2.8 || searchUsers(query, page) || [[view| http://openspinoza.org/tsak/search-users]] || Done
+|-
+|2.9 || showFriendship(sourceId, targetId) || [[view| http://openspinoza.org/tsak/show-friendship]] || Done
+|-
+|2.10 || getFriendsList(userId,cursor) || [[view| http://openspinoza.org/tsak/dump-friends-list]] || Done
+|-
+|2.11 || getFollowersList(userId,cursor) || [[view| http://openspinoza.org/tsak/dump-followers-list]] || Done
+|-
+|2.12 || getFavorites() || [[view| http://openspinoza.org/tsak/dump-favourites]] || Done
+|}
+<br>
+<h4>3. MS_AUG_END_2015</h4>
+{|
+|No. || API || Usage || Status
+|-
+|3.1 || getUserSuggestions(categorySlug) || [[view| http://openspinoza.org/tsak/dump-user-suggestions]] || Done
+|-
+|3.2 || getSuggestedUserCategories() || [[view| http://openspinoza.org/tsak/dump-sugeested-user-catagories]] || Done
+|-
+|3.3 || getMemberSuggestions(categorySlug) || [[view| http://openspinoza.org/tsak/dump-member-suggestions]] || Done
+|-
+|3.4 || getUserLists(listOwnerUserId) || [[view| http://openspinoza.org/tsak/dump-user-lists]] || Done
+|-
+|3.5 || getUserListStatuses(id, paging) || [[view| http://openspinoza.org/tsak/dump-list-statuses]] || Done
+|-
+|3.6 || getSavedSearches() || [[view| http://openspinoza.org/tsak/dump-list-statuses]] || Done
+|-
+|3.7 || lookupFriendships(userIds[]) || [[view| http://openspinoza.org/tsak/lookup-friendship]] || Done
+|-
+|3.8 || getIncomingFriendships(cursor)) || [[view| http://openspinoza.org/tsak/dump-incoming-friendships]] || Done
+|-
+|3.9 || getOutgoingFriendships(cursor) || [[view| http://openspinoza.org/tsak/dump-outgoing-friendships]] || Done
+|-
+|3.10 || getGeoDetails(placeId) || [[view| http://openspinoza.org/tsak/dump-geo-details]] || Done
+|-
+|3.11 || getSimilarPlaces(location, name, containedWithin, streetAddress) || [[view| http://openspinoza.org/tsak/dump-similar-places]] || Done
+|-
+|3.12 || searchPlace (location) || [[view| http://openspinoza.org/tsak/search-place]] || Done
+|-
+|3.13 || getPlaceTrends() || [[view| http://openspinoza.org/tsak/dump-place-trends]] || Done
+|-
+|3.14 || getAvailableTrends() || [[view| http://openspinoza.org/tsak/dump-available-trends]] || Done
+|-
+|3.15 || getClosestTrends() || [[view| http://openspinoza.org/tsak/dump-closest-trends]] || Done
+|-
+|3.16 || getMutesIDs() || [[view| http://openspinoza.org/tsak/dump-mutes-ids]] || Done
+|-
+|3.17 || getMutesList() || [[view| http://openspinoza.org/tsak/dump-mutes-list]] || Done
+|-
+|3.18 || getUserListMemberships(listMemberScreenName, cursor) || [[view| http://openspinoza.org/tsak/dump-user-list-memberships]] || Done
+|-
+|3.19 || getUserListSubscribers(listId, cursor) || [[view| http://openspinoza.org/tsak/dump-user-list-subscribers]] || Done
+|-
+|3.20 || getUserListMembers(listId, cursor) || [[view| http://openspinoza.org/tsak/dump-user-list-members]] || Done
+|-
+|3.21 || getUserListSubscriptions(cursor) || [[view| http://openspinoza.org/tsak/dump-user-list-subscriptions]] || Done
+|-
+|3.22 || getRateLimitStatus() || [[view| http://openspinoza.org/tsak/commands]] || Done
+|-
+|3.23 || getContributees(userId) || - || NA
+|-
+|3.24 || getContributors(userId) || - ||  NA
+|-
+|3.25 || getAPIConfiguration() || -
+|-
+|3.26 || getLanguages() || -
+|-
+|3.27 || getPrivacyPolicy() || -
+|-
+|3.28 || getTermsOfService() || -
+|}
+<br>
+<h4>DOCUMENTATION & CODE REVIEW</h4>
+<h4>4. MS_SEP_MID_2015</h4>
+{|
+|No. || Code Review + Documentation || Status
+|-
+|4.1 || 1. MS_JUL_END_2015 || Done
+|-
+|4.2 || 2. MS_AUG_MID_2015 || Done
+|-
+|4.3 || 3. MS_AUG_END_2015 || Done
+|}
+
+<br>
+<h4>Shell IMPLEMENTATION & TESTING</h4>
+<h4>5. MS_SEP_END_2015</h4>
+<p>A. Shell For TSAK and API Call Linking With Documentation</p>
+<p>B. Testing</p>
+<br>
+<h4>A. Shell FOR TSAK & API CALL LINKING WITH DOCUMENTATION</h4>
+{|
+|No. || Title || Status
+|-
+|1 || Basic Shell Interface || Done
+|-
+|2 || Commands Integration || Done
+|-
+|3 || API Call Linking With Documentation|| Done
+|}
+
+<br>
+<h4>B. TESTING</h4>
+{|
+|No. || Managing Class || Commands || Status
+|-
+|1 || FFManager || <li>dumpFollowerIDs -uname</li> <li>dumpFollowerIDs -uid</li> <li>dumpFriendIDs -uname</li> <li>dumpFriendIDs -uid</li> || Tested
+|-
+|2 || AccountManager|| <li>dumpUserListMemberships -uname</li> <li>dumpUserListMemberships -uid</li> <li>dumpMutesIDs</li> <li>dumpMutesList</li> <li>dumpSavedSearches</li> <li>dumpFavourites</li> <li>dumpBlockList</li> || Tested
+|-
+|3 || FriendshipManager|| <li>dumpIncomingFriendships</li> <li>dumpOutgoingFriendships</li> <li>showFriendShip </li> <li>dumpFriendsList -uname</li> <li>dumpFriendsList -uid</li> <li>dumpFollowersList -uname</li> <li>dumpFollowersList -uid</li> || Tested
+|}
+<br>
+
+<h4>TESTING, Shell REVIEW & ACTIVITY STREAMS</h4>
+<h4>6. MS_OCT_MID_2015</h4>
+<p>A. Testing Continue</p>
+<p>B. Shell Review/Verification</p>
+<p>C. Activity Streams</p>
+
+<h4>A. TESTING CONT.</h4>
+{|
+|No. || Managing Class || Commands || Status
+|-
+|4 || GisManager|| <li>dumpClosestTrends</li> <li>dumpPlaceTrends</li> <li>dumpAvailableTrends</li> <li>searchPlace</li> <li>dumpSimilarPlaces</li> <li>dumpGeoDetails</li> || Tested
+|-
+|5 || ListsManager || <li>dumpListStatuses</li> <li>dumpUserLists</li> <li>dumpUserListSubscribers</li> <li>dumpUserListMemberships</li> <li>dumpUserListSubscriptions</li> <li>dumpUserListMembers</li> || Tested
+|-
+|6 || SearchManager|| <li>searchUsers</li> <li>dumpTweets</li> || Tested
+|-
+|7 || StatusesManager || <li>dumpStatus</li> <li>dumpRetweeters</li> <li>dumpMentionsTimeLine</li> <li>dumpHomeTimeLine</li> <li>dumpUserTimeLine -uname</li> <li>dumpUserTimeLine -uid</li> <li>dumpOwnRetweets</li> || Tested
+|-
+|8 || UsersManager|| <li>dumpSugeestedUserCats</li> <li>dumpUserSuggestions</li> <li>dumpMemberSuggestions</li> || Tested
+|}
+
+<br>
+
+<h4>B. Shell REVIEW & VERIFICATION</h4>
+{|
+|No. || Title|| Status
+|-
+|1 || Shell Review and Verification || Done
+|}
+<br>
+
+<h4>C. ACTIVITY STREAMS</h4>
+{|
+|No. || Title|| Status
+|-
+|6.1 || Implementation || Done
+|}
+<br>
+
+<br>
+<h4>Twitter Streaming API</h4>
+<h4>7. MS_NOV_END_2015</h4>
+{|
+|No. || Title || Desc || Status
+|-
+|7.1 || Integrating Streaming API || Integrating Twitter Streaming API with TSAK || Cont.
+|-
+|7.2 || Testing Streaming API || Testing... || P
+|-
+|7.3 || Test Cases For Streaming API || Writing Test Cases || P
+|-
+|7.4 || Further Improvements || Looking for further improvements || P
+|}
+
+&laquo; [[Project Source| https://github.com/bit-whacker/twitter-swiss-army-knife]]
+<br>
+&laquo; [[Documentation| http://openspinoza.org]]
