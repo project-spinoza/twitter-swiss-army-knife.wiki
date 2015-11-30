@@ -190,20 +190,25 @@
 |6.1 || Implementation || Done
 |}
 <br>
-
-<br>
-<h4>Twitter Streaming API</h4>
-<h4>7. MS_NOV_END_2015</h4>
+<h4>7. MS_NOV_MID_2015</h4> TSAK REBUILD
 {|
 |No. || Title || Desc || Status
 |-
-|7.1 || Twitter Streaming API || Twitter Streaming API || Done.
+|7.1 || TSAK Recoding || Recoding TSAK || Done.
+|}
+<br>
+<h4>Twitter Streaming API</h4>
+<h4>8. MS_NOV_END_2015</h4>
+{|
+|No. || Title || Desc || Status
 |-
-|7.2 || Testing Streaming API || Testing... || Done.
+|8.1 || Twitter Streaming API || Twitter Streaming API || Done.
 |-
-|7.3 || Merge || Merging Twitter Streaming Api with TSAK || P.
+|8.2 || Testing Streaming API || Testing... || Done.
 |-
-|7.4 || After merge Test Cases || Write Test Cases after merging streaming Api || P.
+|8.3 || Merge || Merging Twitter Streaming Api with TSAK || P.
+|-
+|8.4 || After merge Test Cases || Write Test Cases after merging streaming Api || P.
 |-
 |7.5 || Further Improvements || Looking for further improvements || P
 |}
