@@ -206,6 +206,4 @@
 |7.4 || Further Improvements || Looking for further improvements || P
 |}
 
-&laquo; [[Project Source| https://github.com/bit-whacker/twitter-swiss-army-knife]]
-<br>
-&laquo; [[Documentation| http://openspinoza.org]]
+&laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
