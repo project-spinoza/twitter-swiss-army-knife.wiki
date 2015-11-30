@@ -190,7 +190,7 @@
 |6.1 || Implementation || Done
 |}
 <br>
-<h4>7. MS_NOV_MID_2015</h4> TSAK REBUILD
+<h4>7. <code>MS_NOV_MID_2015</code> TSAK REBUILD</h4>
 {|
 |No. || Title || Desc || Status
 |-
