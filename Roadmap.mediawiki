@@ -197,13 +197,15 @@
 {|
 |No. || Title || Desc || Status
 |-
-|7.1 || Integrating Streaming API || Integrating Twitter Streaming API with TSAK || Cont.
+|7.1 || Twitter Streaming API || Twitter Streaming API || Done.
 |-
-|7.2 || Testing Streaming API || Testing... || P
+|7.2 || Testing Streaming API || Testing... || Done.
 |-
-|7.3 || Test Cases For Streaming API || Writing Test Cases || P
+|7.3 || Merge || Merging Twitter Streaming Api with TSAK || P.
 |-
-|7.4 || Further Improvements || Looking for further improvements || P
+|7.4 || After merge Test Cases || Write Test Cases after merging streaming Api || P.
+|-
+|7.5 || Further Improvements || Looking for further improvements || P
 |}
 
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
