@@ -195,6 +195,8 @@
 |No. || Title || Desc || Status
 |-
 |7.1 || TSAK Recoding || Recoding TSAK || Done.
+|-
+|7.2 || Test Cases || write test cases || Done.
 |}
 <br>
 <h4>Twitter Streaming API</h4>
