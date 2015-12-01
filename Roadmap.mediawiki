@@ -208,9 +208,9 @@
 |-
 |8.2 || Testing Streaming API || Testing... || Done.
 |-
-|8.3 || Merge || Merging Twitter Streaming Api with TSAK || P.
+|8.3 || Merge || Merging Twitter Streaming Api with TSAK || In Progress
 |-
-|8.4 || After merge Test Cases || Write Test Cases after merging streaming Api || P.
+|8.4 || After merge Test Cases || Write Test Cases after merging streaming Api || P
 |-
 |7.5 || Further Improvements || Looking for further improvements || P
 |}
