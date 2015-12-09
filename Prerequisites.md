@@ -15,7 +15,8 @@
 ### 2 Environment setup
 <p><b>2.1</b> On Windows:<br>Make a writable file with the name of tsak.properties on any disk (D,E,F,C,G etc), fill it with your app provided credentials. As shown in figure.</p>
 ![](http://openspinoza.org/assets/images/environment-v.jpg)
-<p>After that go to Control Panel -&gt; System and Security -&gt; System -&gt; Advanced system settings -&gt; Environment variables -&gt; New <br> Fill the variable name and variable value fields. The variable value should contain the path of the tsak.properties file.</p>
+<p>After that go to <br>
+Control Panel -&gt; System and Security -&gt; System -&gt; Advanced system settings -&gt; Environment variables -&gt; New <br>Fill the variable name and variable value fields. The variable value should contain the path of the tsak.properties file.</p>
 ![](http://openspinoza.org/assets/images/window.jpg)
 <p><b>2.2</b> On Linux:<br></p>
 <code> vi /.bash_profile </code>OR<code> vi /.bashrc TSAK_CONF=PATH to tsak.propertise file</code>   
