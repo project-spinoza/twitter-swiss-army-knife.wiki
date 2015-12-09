@@ -21,15 +21,12 @@ After that go to Control Panel -&gt; System and Security -&gt; System -&gt; Adva
 <code> vi /.bash_profile </code>OR<code> vi /.bashrc TSAK_CONF=PATH to tsak.propertise file</code>   
 (make sure directory have read permissions)
 <code> source /.bash_profile </code> OR <code> source /.bashrc echo $TSAK_CONF</code>
+# 3 Running the Application
  <p><b>3.1</b> On Windows:<br>
-			 Run <code>startup.bat</code> file
-			 </p>
-			 
-			 <p><b>3.2</b> On Linux:<br>
-			 Run <code>startup.sh</code> file
-			 </p>
-			 <h4>NOTE:</h4>
-			 <ul>
-				<li>New option <code>-limit</code> added which specifies the number of api calls to be consumed for the commands which require more than one api call, default <code>-limit 1</code></li>
-				<li>For detail description on available commands refer to: <a href="http://openspinoza.org/tsak/commands">http://openspinoza.org/tsak/commands</a></li>
-			</ul>
+Run <code>startup.bat</code> file</p>
+<p><b>3.2</b> On Linux:<br>Run <code>startup.sh</code> file</p>
+<h4>NOTE:</h4>
+<ul>
+<li>New option <code>-limit</code> added which specifies the number of api calls to be consumed for the commands which require more than one api call, default <code>-limit 1</code></li>
+<li>For detail description on available commands refer to: <a href="http://openspinoza.org/tsak/commands">http://openspinoza.org/tsak/commands</a></li>
+</ul>
