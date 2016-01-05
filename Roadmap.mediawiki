@@ -224,7 +224,7 @@
 |-
 |9.2 || Separate class for each command || In Progress
 |-
-|9.3 || Class Organization (package base) || Done
+|9.3 || Class Organization (package base) || In Progress
 |}
 <br>
 <b>CODE IMPROVEMENT</b>
