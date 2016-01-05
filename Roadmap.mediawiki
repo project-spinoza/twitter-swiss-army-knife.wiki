@@ -214,5 +214,30 @@
 |-
 |7.5 || Further Improvements || Looking for further improvements || In Progress
 |}
-
+<br>
+<h2>9. MS_JAN_MID_2016</h2>
+<h4>CODE ORGANIZATION & DOCUMENTATOIN REFINEMENT</h4>
+{|
+|No. || Organization & Refinements || Status
+|-
+|9.1 || Doc Refinement || In Progress
+|-
+|9.2 || Separate class for each command || In Progress
+|-
+|9.3 || Class Organization (package base) || Done
+|}
+<br>
+<h4>CODE IMPROVEMENT</h4>
+{|
+|No. || Code Improvement || Status
+|-
+|9.4 || Auto Scanning of Commands || P
+|-
+|9.5 || Facility to Register new Command || P
+|-
+|9.6 || Command/Commands Usage Help || P
+|-
+|9.7 || Improve API Class(TwitterSwissArmyKnife) by make it easily extendable || P
+|}
+<br>
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
