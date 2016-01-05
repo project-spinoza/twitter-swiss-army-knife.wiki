@@ -215,8 +215,8 @@
 |7.5 || Further Improvements || Looking for further improvements || In Progress
 |}
 <br>
-<h2>9. MS_JAN_MID_2016</h2>
-<h4>CODE ORGANIZATION & DOCUMENTATOIN REFINEMENT</h4>
+<h4>9. MS_JAN_MID_2016</h4>
+<b>CODE ORGANIZATION & DOCUMENTATION REFINEMENT</b>
 {|
 |No. || Organization & Refinements || Status
 |-
@@ -227,7 +227,7 @@
 |9.3 || Class Organization (package base) || Done
 |}
 <br>
-<h4>CODE IMPROVEMENT</h4>
+<b>CODE IMPROVEMENT</b>
 {|
 |No. || Code Improvement || Status
 |-
