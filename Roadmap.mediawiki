@@ -242,7 +242,7 @@
 <br>
 
 <h1> :+1: FIRST RELEASE v1.0.0 :+1: </h1>
-<b><i>Releasing First Version On MON 11 JAN 2016 </i></b>
+<b><i>Releasing First Version On MON JAN 11 2016 </i></b>
 {|
 |No. || Release || Status
 |-
