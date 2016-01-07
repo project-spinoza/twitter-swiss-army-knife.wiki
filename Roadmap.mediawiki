@@ -237,7 +237,9 @@
 |-
 |9.6 || Command/Commands Usage Help || In Progress
 |-
-|9.7 || Improve API Class(TwitterSwissArmyKnife) by make it easily extendable || In Progress
+|9.7 || Improve API Class(TwitterSwissArmyKnife) by making it easily extendable || In Progress
+|-
+|9.8 || Update / push modification to github || P
 |}
 <br>
 
