@@ -239,7 +239,9 @@
 |-
 |9.7 || Improve API Class(TwitterSwissArmyKnife) by making it easily extendable || In Progress
 |-
-|9.8 || Update / push modification to github || P
+|9.8 || write test cases || In Progress
+|-
+|9.9 || Update / push modification to github || P
 |}
 <br>
 
