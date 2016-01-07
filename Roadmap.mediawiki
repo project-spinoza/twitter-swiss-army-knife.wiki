@@ -231,13 +231,21 @@
 {|
 |No. || Code Improvement || Status
 |-
-|9.4 || Auto Scanning of Commands || P
+|9.4 || Auto Scanning of Commands || In Progress
 |-
-|9.5 || Facility to Register new Command || P
+|9.5 || Facility to Register new Command || In Progress
 |-
-|9.6 || Command/Commands Usage Help || P
+|9.6 || Command/Commands Usage Help || In Progress
 |-
-|9.7 || Improve API Class(TwitterSwissArmyKnife) by make it easily extendable || P
+|9.7 || Improve API Class(TwitterSwissArmyKnife) by make it easily extendable || In Progress
 |}
 <br>
+
+<h1>10.FIRST RELEASE v1.0.0 :+1: </h1>
+<b><i>Releasing First Version On MON 11 JAN 2016 </i></b>
+{|
+|No. || Release || Status
+|-
+|10.1 || Release Notes || P
+|}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
