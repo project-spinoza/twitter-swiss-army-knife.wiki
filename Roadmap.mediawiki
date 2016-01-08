@@ -239,11 +239,11 @@
 |-
 |9.7 || Improve API Class(TwitterSwissArmyKnife) by making it easily extendable || Done
 |-
-|9.8 || write Unit test cases || In Progress
+|9.8 || write Unit test cases || Done
 |-
 |9.9 || write Integration test cases || Done
 |-
-|9.10 || Update / push modification to github || P
+|9.10 || Update / push modification to github || Done
 |}
 <br>
 
