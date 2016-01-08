@@ -212,7 +212,7 @@
 |-
 |8.4 || After merge Test Cases || Write Test Cases after merging streaming Api || Done
 |-
-|7.5 || Further Improvements || Looking for further improvements || In Progress
+|7.5 || Further Improvements || Looking for further improvements || Done.
 |}
 <br>
 <h4>9. MS_JAN_MID_2016</h4>
@@ -220,28 +220,30 @@
 {|
 |No. || Organization & Refinements || Status
 |-
-|9.1 || Doc Refinement || In Progress
+|9.1 || Doc Refinement || Done
 |-
-|9.2 || Separate class for each command || In Progress
+|9.2 || Separate class for each command || Done
 |-
-|9.3 || Class Organization (package base) || In Progress
+|9.3 || Class Organization (package base) || Done
 |}
 <br>
 <b>CODE IMPROVEMENT</b>
 {|
 |No. || Code Improvement || Status
 |-
-|9.4 || Auto Scanning of Commands || In Progress
+|9.4 || Auto Scanning of Commands || Done
 |-
-|9.5 || Facility to Register new Command || In Progress
+|9.5 || Facility to Register new Command || Done
 |-
-|9.6 || Command/Commands Usage Help || In Progress
+|9.6 || Command Usage Help || Done
 |-
-|9.7 || Improve API Class(TwitterSwissArmyKnife) by making it easily extendable || In Progress
+|9.7 || Improve API Class(TwitterSwissArmyKnife) by making it easily extendable || Done
 |-
-|9.8 || write test cases || In Progress
+|9.8 || write Unit test cases || In Progress
 |-
-|9.9 || Update / push modification to github || P
+|9.9 || write Integration test cases || Done
+|-
+|9.10 || Update / push modification to github || P
 |}
 <br>
 
