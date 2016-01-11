@@ -252,6 +252,15 @@
 {|
 |No. || Release || Status
 |-
-|10.1 || Ready for release || ...
+|19.11 || prepare for release || ...
+|}
+
+<br>
+<h4>10. MS_JAN_END_2016</h4>
+<b>EXPANDING TWITTER SWISS ARMY KNIFE</b>
+{|
+|No. || Release || Status
+|-
+|10.1 || Looking for expanding tsak || In progress
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
