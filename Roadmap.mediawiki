@@ -248,7 +248,7 @@
 <br>
 
 <h1> :+1: FIRST RELEASE v1.0.0 :+1: </h1>
-<b><i>twisster-swiss-army-knife v1.0.0 is ready for release </i></b>
+<b><i>twitter-swiss-army-knife v1.0.0 is ready for release </i></b>
 {|
 |No. || Release || Status
 |-
