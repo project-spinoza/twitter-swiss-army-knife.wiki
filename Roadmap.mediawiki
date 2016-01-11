@@ -252,7 +252,7 @@
 {|
 |No. || Release || Status
 |-
-|19.11 || prepare for release || ...
+|19.11 || ready for release || ...
 |}
 
 <br>
