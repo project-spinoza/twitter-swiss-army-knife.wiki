@@ -217,3 +217,24 @@ Name of the output file to which the result relation will be dumped.<br>
 `tsak showFriendShip -suser ScreenName -tuser ScreenName -o friendship.txt`
 <br>
 <br>
+
+
+## dumpFriendsList 
+This command dumps a collection of users that the specified user is following (also known as their “friends”). The number of friend are subjected to Twitter rate limits.
+### Options
+* `-uname`<br>
+The screen_name of the user for whom to return results for.<br>
+
+* `-uid`<br>
+The ID of the user for whom to return results for.<br>
+
+* `-o`<br>
+Name of the output file to which the Result Users will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpFriendsList -uname screenname -limit 1 -o friendlist.txt`<br>OR<br>
+`tsak dumpFriendsList -uid 01010101 -limit 1 -o friendlist.txt`
+<br>
+<br>
