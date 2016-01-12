@@ -542,3 +542,19 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpUserListMemberships -uid 010101 -limit 1 -o memberships.txt`
 <br>
 <br>
+
+
+## dumpUserListSubscribers 
+This command dumps all subscribers of the specified list to the given output file. Private list subscribers will only be shown if the authenticated user owns the specified list. The number of retrieved twitter lists are subjected to Twitter rate limits.
+### Options
+* `-lid`<br>
+Numerical twitter ID of a list.<br>
+* `-o`<br>
+Name of the given output file to which the List Subcribers will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpUserListSubscribers -lid 02020202 -limit 1 -o subscribers.txt`
+<br>
+<br>
