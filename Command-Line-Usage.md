@@ -199,3 +199,21 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak searchUsers -keywords "Key Word" -o users.txt`
 <br>
 <br>
+
+## showFriendShip 
+This command dumps the relationship properties between the source user and target user, to the given ouput file. Either twitter screen names or IDs will be needed for both source and target user.
+### Options
+* `-suser`<br>
+ScreenName or ID of the source user.<br>
+
+* `-tuser`<br>
+ScreenName or ID of the Target user.<br>
+
+* `-o`<br>
+Name of the output file to which the result relation will be dumped.<br>
+
+
+#### Usage
+`tsak showFriendShip -suser ScreenName -tuser ScreenName -o friendship.txt`
+<br>
+<br>
