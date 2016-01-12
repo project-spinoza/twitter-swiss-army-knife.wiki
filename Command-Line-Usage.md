@@ -69,6 +69,7 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpUserTimeLine -uid 101010111 -limit 1 -o userTimeLine.txt`
 <br>
 <br>
+
 ## dumpHomeTimeLine 
 This command dumps Home TimeLine (Based on provided Twitter Keys and access token) to the provided output file. The number of dumped Tweets are subjected to Twitter rate limits.
 ### Options
