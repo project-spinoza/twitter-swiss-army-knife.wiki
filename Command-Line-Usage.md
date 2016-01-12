@@ -285,3 +285,13 @@ Name of the output file to which the Result users will be dumped.<br>
 <br>
 <br>
 
+
+## dumpUserSuggestions 
+This command dumps the users in a specified twitter category to the given output file.
+### Options
+* `-o`<br>
+Name of the output file to which the result users will be dumped.<br>
+#### Usage
+`tsak dumpUserSuggestions -slug family -o suggestions.txt`
+<br>
+<br>
