@@ -1,16 +1,5 @@
 command line usage of tsak
 
-## dumpAccountSettings 
-Based on provided credentials, this command will dump all of the account properties and settings the authenticating user to provided output file.
-### Options
-* `-o`<br>
-Name of the output file to which the result will be dumped.<br>
-
-
-#### Usage
-`tsak dumpAccountSettings -o accountSettings.txt`
-<br>
-<br>
 ## dumpFollowerIDs
 This command dumps twitter user's followers IDs to the given output file. The number of followers are subjected to Twitter rate limits.
 ### Options
@@ -31,8 +20,21 @@ Represents API limits for the above command and it has a default value 1. This a
 <br>
 <br>
 
+## dumpAccountSettings 
+Based on provided credentials, this command will dump all of the account properties and settings the authenticating user to provided output file.
+### Options
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+
+#### Usage
+`tsak dumpAccountSettings -o accountSettings.txt`
+<br>
+<br>
+
+
 ## dumpFriendIDs 
-This command dumps a valid twitter user's friends IDs, screen name, followers count, and friends count to the given output file. The number of friends IDs are subjected to Twitter rate limits.
+This command dumps a valid twitter user's friends IDs to the given output file. The number of friends IDs are subjected to Twitter rate limits.
 ### Options
 * `-uname`<br>
 twitter user screen name<br>
