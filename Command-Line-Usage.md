@@ -313,3 +313,22 @@ Name of the output file to which the result users will be dumped.<br>
 `tsak dumpMemberSuggestions -slug family -o members.txt`
 <br>
 <br>
+
+## dumpUserLists 
+This command dumps all twitter lists in which the authenticated or specified user subscribes to, including their own. By default it retrieves the authenticated user subscribe list.
+### Options
+* `-uname`<br>
+The screen_name of the user for whom to return results for.<br>
+
+* `-uid`<br>
+twitter user id<br>
+
+* `-o`<br>
+Name of the output file to which the Twitter lists will be dumped of the specified user.<br>
+
+
+#### Usage
+`tsak dumpUserLists -uname screenName -o lists.txt`<br>OR<br>
+`tsak dumpUserLists -uid 010101 -o lists.txt`
+<br>
+<br>
