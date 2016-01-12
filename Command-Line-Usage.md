@@ -99,3 +99,18 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpTweets -keywords "KEY words" -limit 1 -o output.txt`
 <br>
 <br>
+
+## dumpOwnRetweets 
+Based on provided credentials, this command dumps retweets of authenticated user to provided output file. The number of dumped retweets are subjected to Twitter rate limits and cannot exceeds 1500/15min.
+### Options
+* `-o`<br>
+Name of the output file to which own Tweets will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpOwnRetweets -o OwnRetweets.txt`
+<br>
+<br>
+
+
