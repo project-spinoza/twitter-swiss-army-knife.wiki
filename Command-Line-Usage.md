@@ -182,3 +182,20 @@ Name of the output file to which list of blocked users will be dumped.<br>
 `tsak dumpBlockList -o blocklists.txt`
 <br>
 <br>
+
+## searchUsers 
+This command dumps the twitter users to the given output file. whose names or screen names matches the keywords. The number of retrieved twitter users are subjected to Twitter rate limits.
+### Options
+* `-keywords`<br>
+Key word/s that are the Name or ScreenName of the Twitter users.<br>
+
+
+* `-o`<br>
+Name of the output file to which the Result Users will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak searchUsers -keywords "Key Word" -o users.txt`
+<br>
+<br>
