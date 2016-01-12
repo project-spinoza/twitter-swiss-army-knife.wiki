@@ -50,3 +50,22 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpFriendIDs -uid 01010101 -limit 1 -o friendsIDs.txt`
 <br>
 <br>
+## dumpUserTimeLine 
+This command dumps a twitter user's statuses to a file. The number of dumped Tweets are subjected to Twitter rate limits and cannot exceeds 2700/15min.
+### Options
+* `-uname`<br>
+twitter user screen name<br>
+
+* `-uid`<br>
+twitter user id<br>
+
+* `-o`<br>
+optional output file name to which follower IDs will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpUserTimeLine -uname ScreenName -limit 1 -o userTimeLine.txt`<br>OR<br>
+`tsak dumpUserTimeLine -uid 101010111 -limit 1 -o userTimeLine.txt`
+<br>
+<br>
