@@ -41,7 +41,7 @@ twitter user screen name<br>
 twitter user id<br>
 
 * `-o`<br>
-optional output file name to which follower IDs will be dumped.<br>
+optional output file name to which friends IDs will be dumped.<br>
 
 * `-limit`<br>
 Represents API limits for the above command and it has a default value 1. This argument is optional.
@@ -60,12 +60,29 @@ twitter user screen name<br>
 twitter user id<br>
 
 * `-o`<br>
-optional output file name to which follower IDs will be dumped.<br>
+optional output file name to which userTimeLine will be dumped.<br>
 
 * `-limit`<br>
 Represents API limits for the above command and it has a default value 1. This argument is optional.
 #### Usage
 `tsak dumpUserTimeLine -uname ScreenName -limit 1 -o userTimeLine.txt`<br>OR<br>
 `tsak dumpUserTimeLine -uid 101010111 -limit 1 -o userTimeLine.txt`
+<br>
+<br>
+## dumpHomeTimeLine 
+This command dumps Home TimeLine (Based on provided Twitter Keys and access token) to the provided output file. The number of dumped Tweets are subjected to Twitter rate limits.
+
+
+### Options
+
+
+* `-o`<br>
+Name of the output file to which Home timeline will be dumped..<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpHomeTimeLine -o output.txt`
+
 <br>
 <br>
