@@ -402,3 +402,16 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpOutgoingFriendships -limit 1 -o frndships.txt`
 <br>
 <br>
+
+## dumpGeoDetails 
+This command will dump all the information about the specified place, of which ID is provided.
+### Options
+* `-pid`<br>
+Place ID, for which the geo details will be returned.<br>
+
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+#### Usage
+`tsak dumpGeoDetails -pid 00685eca27fbd26b -o ginfo.txt`
+<br>
+<br>
