@@ -271,3 +271,17 @@ Name of the output file to which the Result Tweets will be dumped.<br>
 <br>
 <br>
 
+## dumpSugeestedUserCats 
+This command dumps the list of suggested user categories. The number of retrieved suggested user categories are subjected to Twitter rate limits.
+### Options
+
+
+* `-o`<br>
+Name of the output file to which the Result users will be dumped.<br>
+
+
+#### Usage
+`tsak dumpSugeestedUserCats -o catagories.txt`
+<br>
+<br>
+
