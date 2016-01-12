@@ -509,3 +509,36 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpMutesIDs -limit 1 -o mutes.txt`
 <br>
 <br>
+## dumpMutesList 
+This command dumps all users that are muted by the authenticating twitter user to the given output file. The number of retrieved twitter users are subjected to Twitter rate limits.
+### Options
+* `-o`<br>
+Name of the output file to which muted users will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.<br>
+
+#### Usage
+`tsak dumpMutesList -limit 1 -o mutes.txt`
+<br>
+<br>
+
+## dumpUserListMemberships 
+This command dumps all users that are muted by the authenticating twitter user to the given output file. The number of retrieved twitter users are subjected to Twitter rate limits.
+### Options
+* `-uname`<br>
+Screen name of the user who has membership in twitter lists.<br>
+
+* `-uid`<br>
+Numeric ID of the user who has membership in twitter lists.<br>
+* `-o`<br>
+Name of the output file to which the twitter Lists will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.<br>
+
+#### Usage
+`tsak dumpUserListMemberships -uname screenName -limit 1 -o memberships.txt`<br>OR<br>
+`tsak dumpUserListMemberships -uid 010101 -limit 1 -o memberships.txt`
+<br>
+<br>
