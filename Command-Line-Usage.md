@@ -604,3 +604,10 @@ A boolean parameter which represent stream storage to a file.
 `tsak streamStatuses -keywords "iPhone" -store true -o streamsOut.txt`
 <br>
 <br>
+
+## Help 
+use option --help with tsak command to display command options.
+#### Usage
+`tsak dumpFollowerIDs --help`
+<br>
+<br>
