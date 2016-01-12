@@ -71,11 +71,7 @@ Represents API limits for the above command and it has a default value 1. This a
 <br>
 ## dumpHomeTimeLine 
 This command dumps Home TimeLine (Based on provided Twitter Keys and access token) to the provided output file. The number of dumped Tweets are subjected to Twitter rate limits.
-
-
 ### Options
-
-
 * `-o`<br>
 Name of the output file to which Home timeline will be dumped..<br>
 
