@@ -452,3 +452,15 @@ Name of the output file to which the result will be dumped.<br>
 `tsak searchPlace -lat 51.5072 -long 0.1275 -o place.txt`
 <br>
 <br>
+
+## dumpAvailableTrends 
+This command dumps the locations for which Twitter has trending topic information, to provided output file.
+### Options
+
+* `-o`<br>
+Name of the output file to which the result trends will be dumped.<br>
+
+#### Usage
+`tsak dumpAvailableTrends -o output.txt`
+<br>
+<br>
