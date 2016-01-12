@@ -347,3 +347,18 @@ Name of the output file to which the Result Statuses will be dumped.<br>
 `tsak dumpListStatuses -lid 010101 -o liststatuses.txt`
 <br>
 <br>
+
+
+## dumpSavedSearches 
+This command dumps the authenticated user’s saved search queries to the given ouput file. The number of retrieved queries are subjected to Twitter rate limits.
+### Options
+
+
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+
+#### Usage
+`tsak dumpSavedSearches -o searches.txt`
+<br>
+<br>
