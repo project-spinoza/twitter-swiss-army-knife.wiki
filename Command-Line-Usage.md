@@ -169,3 +169,16 @@ Name of the output file to which the required users will be dumped.<br>
 `tsak dumpUsersLookup -i ids.txt -o lookup.txt`
 <br>
 <br>
+
+## dumpBlockList 
+This command dumps the blocked users list of twitter authenticated user to the provided output file. The number of blocked users retrieved are subjected to Twitter rate limits.
+### Options
+
+* `-o`<br>
+Name of the output file to which list of blocked users will be dumped.<br>
+
+
+#### Usage
+`tsak dumpBlockList -o blocklists.txt`
+<br>
+<br>
