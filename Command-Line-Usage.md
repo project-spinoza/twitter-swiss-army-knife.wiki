@@ -1,4 +1,3 @@
-command line usage of tsak
 
 ## dumpFollowerIDs
 This command dumps twitter user's followers IDs to the given output file. The number of followers are subjected to Twitter rate limits.
