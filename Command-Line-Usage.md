@@ -1,19 +1,21 @@
+command line usage of tsak
 
-`tsak -consumerKey=XXX -consumerSecret=XXX dumpFollowerIDs -uid 101010111 -o followerIDs.txt`
+## dumpFollowerIDs
+This command dumps twitter user's followers IDs to the given output file. The number of followers are subjected to Twitter rate limits.
+### Options
+* `-uname`<br>
+twitter user screen name<br>
 
-This will dump the follower IDs of a twitter userID 101010111 into the file followerIDs.txt
+* `-uid`<br>
+twitter user id<br>
 
-`tsak -consumerKey=XXX -consumerSecret=XXX dumpFollowerIDs -uname someuser -o followerIDs.txt`
+* `-o`<br>
+optional output file name to which follower IDs will be dumped.<br>
 
-This will dump the follower IDs of a user name someuser into the file followerIDs.txt
-
-`tsak -consumerKey=XXX -consumerSecret=XXX dumpFriendIDs -uid 101010111 -o friendIDs.txt`
-
-This will dump the friend IDs of a twitter userID 101010111 into the file friendIDs.txt
-
-`tsak -consumerKey=XXX -consumerSecret=XXX dumpFriendIDs -uname someuser -o friendIDs.txt`
-
-This will dump the friend IDs of a user name someuser into the file friendIDs.txt
-
-
-
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpFollowerIDs -uname screen_name -limit 1 -o followerIDs.txt`<br>OR<br>
+`tsak dumpFollowerIDs -uid 101010111 -limit 1 -o followerIDs.txt`
+<br>
+<br>
