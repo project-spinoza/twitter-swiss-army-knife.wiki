@@ -82,3 +82,17 @@ Represents API limits for the above command and it has a default value 1. This a
 
 <br>
 <br>
+## dumpTweets 
+This command dumps searched Tweets containing the provided keywords to the given output file. The number of retrieved Tweets are subjected to Twitter rate limits.
+### Options
+* `-keywords`<br>
+Search tweets containing these keywords<br>
+* `-o`<br>
+Name of the output file to which the searched Tweets will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpTweets -keywords "KEY words" -limit 1 -o output.txt`
+<br>
+<br>
