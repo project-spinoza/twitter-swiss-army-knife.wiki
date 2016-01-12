@@ -238,3 +238,36 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpFriendsList -uid 01010101 -limit 1 -o friendlist.txt`
 <br>
 <br>
+
+## dumpFollowersList 
+This command dumps a collection of users that the specified user is followed by (otherwise known as their “followers”).
+### Options
+* `-uname`<br>
+The screen_name of the user for whom to return results for.<br>
+
+* `-uid`<br>
+The ID of the user for whom to return results for.<br>
+
+* `-o`<br>
+Name of the output file to which the Result Users will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpFollowersList -uname screenname -limit 1 -o followers.txt`<br>OR<br>
+`tsak dumpFollowersList -uid 010101 -limit 1 -o followers.txt`
+<br>
+<br>
+
+## dumpFavourites 
+This command dumps the favourite tweets of the authenticated user to the provided output file. The number of favourite tweets to be dumped, are subjected to Twitter rate limits.
+### Options
+* `-o`<br>
+Name of the output file to which the Result Tweets will be dumped.<br>
+
+
+#### Usage
+`tsak dumpFavourites -o favourites.txt`
+<br>
+<br>
+
