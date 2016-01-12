@@ -362,3 +362,16 @@ Name of the output file to which the result will be dumped.<br>
 `tsak dumpSavedSearches -o searches.txt`
 <br>
 <br>
+
+## lookupFriendShip 
+This command the relationships of the authenticating user to the users contained in the given input file contained of 100 twitter screen names or IDs. Values for connections can be: following, following_requested, followed_by, none, blocking, muting.
+### Options
+* `-i`<br>
+Path/Name of the file in containing id's/screen_names of the users to be looked up for frienship properties to authenticating user.<br>
+
+* `-o`<br>
+Name of the output file to which the required users will be dumped.<br>
+#### Usage
+`tsak lookupFriendShip -i ids.txt -o frndships.txt`
+<br>
+<br>
