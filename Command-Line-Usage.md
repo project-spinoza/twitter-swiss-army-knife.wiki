@@ -558,3 +558,48 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpUserListSubscribers -lid 02020202 -limit 1 -o subscribers.txt`
 <br>
 <br>
+
+## dumpUserListMembers 
+This command dumps all members of specified twitter list to the given output file. Private list members will only be shown if the authenticated user owns the specified list. The number of retrieved list members are subjected to Twitter rate limits.
+### Options
+* `-lid`<br>
+Numerical ID of a twitter list.<br>
+* `-o`<br>
+Name of the output file to which the List members will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpUserListMembers -lid 02020202 -limit 1 -o output.txt`
+<br>
+<br>
+
+## dumpUserListSubscriptions 
+This command dumps a collection of the lists to the given ouput file, in which the specified user is subscribed to. Other than user’s own lists. The number of retrieved twitter lists are subjected to Twitter rate limits.
+### Options
+* `-uname`<br>
+Screen name of a valid twitter user.<br>
+* `-o`<br>
+Name of the output file to which the List Memebership users will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpUserListSubscriptions -uname screenName -limit 1 -o subscription.txt`
+<br>
+<br>
+
+## streamStatuses 
+Based on provided credentials, this command will dump all the streaming tweets.
+### Options
+* `-keywords`<br>
+Twitter Streaming tweets contain these keywords.<br>
+* `-o`<br>
+Name of the output file, optional parameter<br>
+
+* `-store`<br>
+A boolean parameter which represent stream storage to a file.
+#### Usage
+`tsak streamStatuses -keywords "iPhone" -store true -o streamsOut.txt`
+<br>
+<br>
