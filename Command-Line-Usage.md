@@ -389,3 +389,16 @@ Represents API limits for the above command and it has a default value 1. This a
 `tsak dumpIncomingFriendships -limit 1 -o frndships.txt`
 <br>
 <br>
+
+## dumpOutgoingFriendships 
+This command dumps a collection of numeric IDs for every protected user for whom the authenticating twitter user has a pending follow request, to the given output file. The number of retrieved twitter IDs are subjected to Twitter rate limits.
+### Options
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpOutgoingFriendships -limit 1 -o frndships.txt`
+<br>
+<br>
