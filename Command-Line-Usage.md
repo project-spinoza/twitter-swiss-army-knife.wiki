@@ -138,3 +138,19 @@ Name of the output file to which the Retweeters of the Specified Tweet will be d
 `tsak dumpRetweeters -sid 01010101 -o Retweeters.txt`
 <br>
 <br>
+
+## dumpMentionsTimeLine 
+This command dumps the tweets (containing a users’s @screen_name) for the authenticating user. The number of retrieved tweets are subjected to Twitter rate limits.
+### Options
+
+
+* `-o`<br>
+Name of the output file to which the Mention timeline of authenticated user, will be dumped.<br>
+
+
+#### Usage
+`tsak dumpMentionsTimeLine -o MentionTimeline.txt`
+<br>
+<br>
+
+
