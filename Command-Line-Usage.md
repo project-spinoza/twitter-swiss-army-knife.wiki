@@ -375,3 +375,17 @@ Name of the output file to which the required users will be dumped.<br>
 `tsak lookupFriendShip -i ids.txt -o frndships.txt`
 <br>
 <br>
+
+## dumpIncomingFriendships 
+This command dumps a collection of numeric IDs of twitter users to the provided output file, who has a pending follow request to the authenticating user.
+### Options
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.
+#### Usage
+`tsak dumpIncomingFriendships -limit 1 -o frndships.txt`
+<br>
+<br>
