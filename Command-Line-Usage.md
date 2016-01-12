@@ -594,14 +594,16 @@ Represents API limits for the above command and it has a default value 1. This a
 Based on provided credentials, this command will dump all the streaming tweets.
 ### Options
 * `-keywords`<br>
-Twitter Streaming tweets contain these keywords.<br>
+comma separated list of keywords e.g. iphone OR iphone,samsung.<br>
 * `-o`<br>
 Name of the output file, optional parameter<br>
 
-* `-store`<br>
-A boolean parameter which represent stream storage to a file.
+* `-show`<br>
+use this option if you want the online streaming to be displayed on console.
 #### Usage
-`tsak streamStatuses -keywords "iPhone" -store true -o streamsOut.txt`
+`tsak streamStatuses -keywords "iPhone" -o streamsOut.txt`
+<br>OR<br>
+`tsak streamStatuses -keywords "iPhone" -show -o streamsOut.txt`
 <br>
 <br>
 
