@@ -495,3 +495,17 @@ Name of output file to which the result will be dumped.<br>
 `tsak dumpClosestTrends -lat 0.0 -long 0.0 -o ClosestTrends.txt`
 <br>
 <br>
+
+## dumpMutesIDs 
+This command dumps an array of numeric user ids that are muted by the authenticating twitter user, to the given output file. The number of retrieved twitter IDs are subjected to Twitter rate limits.
+### Options
+* `-o`<br>
+Name of the output file to which the IDs will be dumped.<br>
+
+* `-limit`<br>
+Represents API limits for the above command and it has a default value 1. This argument is optional.<br>
+
+#### Usage
+`tsak dumpMutesIDs -limit 1 -o mutes.txt`
+<br>
+<br>
