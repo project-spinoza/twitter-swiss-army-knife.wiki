@@ -464,3 +464,34 @@ Name of the output file to which the result trends will be dumped.<br>
 `tsak dumpAvailableTrends -o output.txt`
 <br>
 <br>
+
+## dumpPlaceTrends 
+This command dumps top 10 trending topics for the specific WOEID to the given output file, if trending information is available for it.
+### Options
+* `-woeid `<br>
+The Yahoo! Where On Earth ID of the location.<br>
+
+* `-o`<br>
+Name of output file to which the trends will be dumped.<br>
+#### Usage
+`tsak dumpPlaceTrends -woeid 010101 -o trends.txt`
+<br>
+<br>
+
+## dumpClosestTrends 
+This command dumps locations for which the twitter has trending topic information that is closest to the specified location, to the provided output file.
+### Options
+* `-lat`<br>
+Latitude of place (e.g 51.5072 for London).<br>
+
+* `-long`<br>
+Longitude of place (e.g -0.1275 for London).<br>
+
+* `-o`<br>
+Name of output file to which the result will be dumped.<br>
+
+
+#### Usage
+`tsak dumpClosestTrends -lat 0.0 -long 0.0 -o ClosestTrends.txt`
+<br>
+<br>
