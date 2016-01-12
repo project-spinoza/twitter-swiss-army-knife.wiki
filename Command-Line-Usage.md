@@ -297,3 +297,19 @@ Name of the output file to which the result users will be dumped.<br>
 `tsak dumpUserSuggestions -slug family -o suggestions.txt`
 <br>
 <br>
+
+## dumpMemberSuggestions 
+This command dumps twitter users in a given category of the Twitter suggested user list and also their most recent status if they are not a protected user, to the given ouput file. The number of retrieved twitter users are subjected to Twitter rate limits.rate limits.
+### Options
+* `-slug`<br>
+The short name of list or a category.<br>
+
+
+* `-o`<br>
+Name of the output file to which the result users will be dumped.<br>
+
+
+#### Usage
+`tsak dumpMemberSuggestions -slug family -o members.txt`
+<br>
+<br>
