@@ -133,6 +133,7 @@ This command dumps retweeters of the specified Tweet to the given output file, a
 Status ID of the desired status.<br>
 * `-o`<br>
 Name of the output file to which the Retweeters of the Specified Tweet will be dumped.<br>
+
 #### Usage
 `tsak dumpRetweeters -sid 01010101 -o Retweeters.txt`
 <br>
