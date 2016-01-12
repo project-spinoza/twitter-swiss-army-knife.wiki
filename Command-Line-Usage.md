@@ -415,3 +415,22 @@ Name of the output file to which the result will be dumped.<br>
 `tsak dumpGeoDetails -pid 00685eca27fbd26b -o ginfo.txt`
 <br>
 <br>
+
+## dumpSimilarPlaces 
+This command will dump all the similar place for the specified place, to the given output file. The number of retrieved places are subjected to Twitter rate limits.
+### Options
+* `-lat`<br>
+Latitude of the place, for which the result will be returned.<br>
+
+* `-long`<br>
+Longitude of the place, for which the result will be returned.<br>
+* `-pname`<br>
+Name of the place, for which the result will be returned.
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+
+#### Usage
+`tsak dumpSimilarPlaces -lat 51.5072 -long 0.1275 -pname london -o places.txt`
+<br>
+<br>
