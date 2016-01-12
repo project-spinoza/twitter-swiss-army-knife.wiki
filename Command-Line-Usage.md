@@ -154,3 +154,18 @@ Name of the output file to which the Mention timeline of authenticated user, wil
 <br>
 
 
+## dumpUsersLookup 
+This command dumps the specified twitter users data whose twitter's ids/screen_name are given in the input file.
+### Options
+* `-i`<br>
+Path/Name of the file in containing id's/screen_names of the users to be Looked up.<br>
+
+
+* `-o`<br>
+Name of the output file to which the required users will be dumped.<br>
+
+
+#### Usage
+`tsak dumpUsersLookup -i ids.txt -o lookup.txt`
+<br>
+<br>
