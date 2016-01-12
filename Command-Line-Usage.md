@@ -332,3 +332,18 @@ Name of the output file to which the Twitter lists will be dumped of the specifi
 `tsak dumpUserLists -uid 010101 -o lists.txt`
 <br>
 <br>
+
+## dumpListStatuses 
+This command dumps tweets of the specified list authored by list members to the given output file. Retweets are included by default. The number of retrieved tweets are subjected to Twitter rate limits.
+### Options
+* `-lid`<br>
+The ID of List for which statuses will be return.<br>
+
+* `-o`<br>
+Name of the output file to which the Result Statuses will be dumped.<br>
+
+
+#### Usage
+`tsak dumpListStatuses -lid 010101 -o liststatuses.txt`
+<br>
+<br>
