@@ -113,4 +113,16 @@ Represents API limits for the above command and it has a default value 1. This a
 <br>
 <br>
 
+## dumpStatus 
+This command dumps a twitter Status to the given output file as per provided status-id.
+### Options
+* `-sid`<br>
+Status ID of the desired status.<br>
+* `-o`<br>
+Name of the output file to which the Twitter status will be dumped..<br>
+
+#### Usage
+`tsak dumpStatus -sid 01010101 -o Statuses.txt`
+<br>
+<br>
 
