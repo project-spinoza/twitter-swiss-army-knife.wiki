@@ -434,3 +434,21 @@ Name of the output file to which the result will be dumped.<br>
 `tsak dumpSimilarPlaces -lat 51.5072 -long 0.1275 -pname london -o places.txt`
 <br>
 <br>
+
+## searchPlace 
+This command will dump all the information about the required place, of which latitude and longitude are provided.
+### Options
+* `-lat`<br>
+Latitude of the place, which is to be searched.<br>
+
+* `-long`<br>
+Longitude of the place, which is to be searched.<br>
+
+* `-o`<br>
+Name of the output file to which the result will be dumped.<br>
+
+
+#### Usage
+`tsak searchPlace -lat 51.5072 -long 0.1275 -o place.txt`
+<br>
+<br>
