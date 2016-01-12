@@ -20,7 +20,7 @@ Represents API limits for the above command and it has a default value 1. This a
 <br>
 
 ## dumpAccountSettings 
-Based on provided credentials, this command will dump all of the account properties and settings the authenticating user to provided output file.
+Based on provided credentials, this command will dump all of the account properties and settings of the authenticating user to the output file.
 ### Options
 * `-o`<br>
 Name of the output file to which the result will be dumped.<br>
