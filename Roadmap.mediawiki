@@ -263,6 +263,6 @@
 |-
 |10.1 || Looking for expanding tsak || In progress
 |-
-|10.2 || Write Command line [usage](https://github.com/project-spinoza/twitter-swiss-army-knife/wiki/Command-Line-Usage) || In progress
+|10.2 || Write Command line [[usage| https://github.com/project-spinoza/twitter-swiss-army-knife/wiki/Command-Line-Usage]] || In progress
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
