@@ -265,8 +265,10 @@
 |-
 |10.2 || create front end UI for tsak || Done
 |-
-|10.3 || Improve extendability of tsak || Done
+|10.3 || Testing tsak UI || In Progress
 |-
-|10.3 || Looking for expanding tsak || In progress
+|10.4 || Improve extendability of tsak || Done
+|-
+|10.5 || Looking for expanding tsak || In progress
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
