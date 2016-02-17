@@ -265,11 +265,9 @@
 |-
 |10.2 || create front end UI for tsak || Done
 |-
-|10.3 || Testing tsak UI || In Progress
+|10.3 || Testing tsak UI || Done.
 |-
 |10.4 || Improve extendability of tsak || Done
-|-
-|10.5 || Looking for expanding tsak || In progress
 |}
 <br>
 <h4>11. MS___2016</h4>
@@ -277,8 +275,18 @@
 {|
 |No. || Release || Status
 |-
-|11.1 || fetch interested data from streaming || In Progress
+|11.1 || fetch interesting data from streaming || In Progress
 |-
-|11.2 || looking to add POST functionality with TSAK || Pending
+|11.2 || adding filteration options with command || Pending
+|-
+|11.3 || looking to add POST functionality with TSAK || Pending
+|-
+|11.4 || add new command to fetch negative tweets || Pending
+|-
+|11.5 || add new command to fetch positive tweets || Pending
+|-
+|11.6 || add new command to fetch neutral tweets || Pending
+|-
+|11.6 || improve new added commands || Pending
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
