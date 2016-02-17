@@ -287,9 +287,9 @@
 |-
 |11.6 || improve new added commands || Pending
 |-
-|11.7 || looking to add POST functionality with TSAK || Pending
+|11.7 || Improve test cases || Pending
 |-
-|11.8 || Improve test cases || Pending
+|11.8 || looking to add POST functionality with TSAK || Pending
 |-
 |11.9 || Further improvements || Pending
 |}
