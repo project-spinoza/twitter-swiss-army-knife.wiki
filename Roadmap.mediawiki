@@ -279,14 +279,18 @@
 |-
 |11.2 || adding filteration options with command || Pending
 |-
-|11.3 || looking to add POST functionality with TSAK || Pending
+|11.3 || add new command to fetch negative tweets || Pending
 |-
-|11.4 || add new command to fetch negative tweets || Pending
+|11.4 || add new command to fetch positive tweets || Pending
 |-
-|11.5 || add new command to fetch positive tweets || Pending
-|-
-|11.6 || add new command to fetch neutral tweets || Pending
+|11.5 || add new command to fetch neutral tweets || Pending
 |-
 |11.6 || improve new added commands || Pending
+|-
+|11.7 || looking to add POST functionality with TSAK || Pending
+|-
+|11.8 || Improve test cases || Pending
+|-
+|11.9 || Further improvements || Pending
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
