@@ -275,15 +275,15 @@
 {|
 |No. || Release || Status
 |-
-|11.1 || fetch interesting data from streaming || In Progress
+|11.1 || fetch interesting data from streaming || Pending
 |-
 |11.2 || adding filteration options with command || Pending
 |-
-|11.3 || add new command to fetch negative tweets || Pending
+|11.3 || add new command to fetch negative tweets || In Progress
 |-
-|11.4 || add new command to fetch positive tweets || Pending
+|11.4 || add new command to fetch positive tweets || In Progress
 |-
-|11.5 || add new command to fetch neutral tweets || Pending
+|11.5 || add new command to fetch neutral tweets || In Progress
 |-
 |11.6 || improve new added commands || Pending
 |-
