@@ -270,27 +270,32 @@
 |10.4 || Improve extendability of tsak || Done
 |}
 <br>
-<h4>11. MS___2016</h4>
+<h4>11. MS_MARCH_MID_2016</h4>
 <b>EXPANDING TWITTER SWISS ARMY KNIFE</b>
 {|
 |No. || Release || Status
 |-
-|11.1 || fetch interesting data from streaming || Pending
+|11.1 || add new command to fetch negative tweets || Done
 |-
-|11.2 || adding filteration options with command || Pending
+|11.2 || add new command to fetch positive tweets || Done
 |-
-|11.3 || add new command to fetch negative tweets || In Progress
+|11.3 || add new command to fetch neutral tweets || Done
 |-
-|11.4 || add new command to fetch positive tweets || In Progress
+|11.4 || fetch interesting data from streaming || Pending
 |-
-|11.5 || add new command to fetch neutral tweets || In Progress
+|11.5 || adding filteration options with command || Pending
+|}
+
+<br>
+<h4>12. MS_MARCH_END_2016</h4>
+<b>PYTHON NLP PROCESSING</b>
+{|
+|No. || Release || Status
 |-
-|11.6 || improve new added commands || Pending
+|12.1 || Create a version of tsak in python || In Progress
 |-
-|11.7 || Improve test cases || Pending
+|12.2 || Sentiment analysis of tweets `python` || In Progress
 |-
-|11.8 || looking to add POST functionality with TSAK || Pending
-|-
-|11.9 || Further improvements || Pending
+|12.3 || Other nlp operations on tweets `python` || In Progress
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
