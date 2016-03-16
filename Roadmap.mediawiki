@@ -296,6 +296,6 @@
 |-
 |12.4 || fetch interesting data from streaming || Pending
 |-
-|12.5 || adding filter options with command || Pending
+|12.5 || adding filter option with command || Pending
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
