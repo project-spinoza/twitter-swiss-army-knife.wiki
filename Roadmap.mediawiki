@@ -280,10 +280,6 @@
 |11.2 || add new command to fetch positive tweets || Done
 |-
 |11.3 || add new command to fetch neutral tweets || Done
-|-
-|11.4 || fetch interesting data from streaming || Pending
-|-
-|11.5 || adding filteration options with command || Pending
 |}
 
 <br>
@@ -292,10 +288,14 @@
 {|
 |No. || Release || Status
 |-
-|12.1 || Create a version of tsak in python || In Progress
+|12.1 || Create a version of tsak <code>python</code> || In Progress
 |-
-|12.2 || Sentiment analysis of tweets `python` || In Progress
+|12.2 || Sentiment analysis of tweets <code>python</code> || In Progress
 |-
-|12.3 || Other nlp operations on tweets `python` || In Progress
+|12.3 || Other nlp operations on tweets <code>python</code> || Pending
+|-
+|12.4 || fetch interesting data from streaming || Pending
+|-
+|12.5 || adding filteration options with command || Pending
 |}
 &laquo; [[Official Documentation| http://openspinoza.org/twittergrapher/home]]
